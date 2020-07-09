@@ -1,0 +1,3 @@
+# When creating an app
+1. always be sure to edit tests.py to run browser bots for automated testing; these need to include a minimum of two test cases; one test case should include random decisions (i.e. the bot, for each formfield, chooses randomly from the available choices); one test case should be deterministic and should have a known (and testable) outcome
+2. always save relevant player.vars in participant.vars at the end of a page/app; the goal will always be to use some version of a summary app to then dump all participant.vars as player.vars (using a LongStringField, I believe) and have a complete picture of subject decisions for the experiment using on the csv file for that summary app
